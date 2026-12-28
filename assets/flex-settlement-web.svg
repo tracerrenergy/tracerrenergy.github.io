@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-labelledby="web-title web-desc">
+  <title id="web-title">UK flexible energy settlement: one blocked BM dispute stalls everything</title>
+  <desc id="web-desc">UK market diagram showing Wholesale, Balancing Mechanism, NESO Ancillary Services, and Grid Tariffs flowing across Portfolio, BMU, and Asset aggregation levels. A disputed or blocked Balancing Mechanism settlement towards the TSO blocks TSO settlement, supplier settlement, and asset owner payouts.</desc>
+  <defs>
+    <style>
+      .f-sans { font-family: "Schibsted Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .f-mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+    <marker id="arr-ok" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1.5 1.5L6.5 4L1.5 6.5" fill="none" stroke="#7d90ad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-alert" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M1.5 1.5L6.5 4L1.5 6.5" fill="none" stroke="#d92d20" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="880" height="460" rx="12" fill="#f8fafd"/>
+
+  <!-- Column Headers -->
+  <g class="f-mono" font-size="11" font-weight="600" fill="#526280" letter-spacing="0.4">
+    <text x="28" y="34">1. UK MARKETS &amp; RULES</text>
+    <text x="320" y="34">2. AGGREGATION LEVEL</text>
+    <text x="632" y="34">3. SETTLEMENT IMPACT</text>
+  </g>
+  <line x1="28" y1="46" x2="852" y2="46" stroke="#dce4f2" stroke-width="1"/>
+
+  <!-- Normal Connectors (light slate) -->
+  <g fill="none" stroke="#9fb0cc" stroke-width="1.6">
+    <!-- Wholesale -> Portfolio -->
+    <path d="M234 98 C272 98, 272 104, 316 104" marker-end="url(#arr-ok)"/>
+    <!-- NESO Services -> Asset -->
+    <path d="M234 256 C276 256, 276 310, 316 310" marker-end="url(#arr-ok)"/>
+    <!-- Grid Tariffs -> Asset -->
+    <path d="M234 334 C272 334, 272 330, 316 330" marker-end="url(#arr-ok)"/>
+    <!-- Portfolio -> Supplier (context line) -->
+    <path d="M568 104 C598 104, 598 198, 628 198" marker-end="url(#arr-ok)"/>
+  </g>
+
+  <!-- BLOCKED / DISPUTED BM CASCADE (dashed red) -->
+  <g fill="none" stroke="#d92d20" stroke-width="2.1" stroke-dasharray="5 4">
+    <!-- BM -> BMU / Pool -->
+    <path d="M234 182 L316 182" marker-end="url(#arr-alert)"/>
+    <!-- BMU -> TSO / Elexon Settlement -->
+    <path d="M568 174 C598 174, 598 108, 628 108" marker-end="url(#arr-alert)"/>
+    <!-- BMU -> Supplier Settlement -->
+    <path d="M568 190 C598 190, 598 214, 628 214" marker-end="url(#arr-alert)"/>
+    <!-- BMU -> Asset Level (disaggregation blocked) -->
+    <path d="M442 246 L442 276" marker-end="url(#arr-alert)"/>
+    <!-- Asset Level -> Asset Owner Payouts -->
+    <path d="M568 320 L628 320" marker-end="url(#arr-alert)"/>
+  </g>
+
+  <!-- COLUMN 1: UK MARKETS -->
+  <g class="f-sans">
+    <!-- Wholesale -->
+    <rect x="28" y="68" width="206" height="60" rx="8" fill="#ffffff" stroke="#d5dff0"/>
+    <text x="42" y="93" font-size="13.5" font-weight="600" fill="#111c36">Wholesale &amp; Day-Ahead</text>
+    <text x="42" y="112" class="f-mono" font-size="10.5" fill="#5d6d8c">Exchanges · Imbalance</text>
+
+    <!-- Balancing Mechanism (DISPUTED ORIGIN) -->
+    <rect x="28" y="146" width="206" height="72" rx="8" fill="#fff5f5" stroke="#d92d20" stroke-width="1.6"/>
+    <rect x="42" y="158" width="76" height="17" rx="4" fill="#d92d20"/>
+    <text x="80" y="170" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="600" fill="#ffffff">DISPUTED</text>
+    <text x="42" y="191" font-size="13.5" font-weight="700" fill="#912018">Balancing Mechanism</text>
+    <text x="42" y="207" class="f-mono" font-size="10.5" fill="#b42318">Bids, offers · II → RF runs</text>
+
+    <!-- NESO Services -->
+    <rect x="28" y="232" width="206" height="58" rx="8" fill="#ffffff" stroke="#d5dff0"/>
+    <text x="42" y="256" font-size="13.5" font-weight="600" fill="#111c36">NESO Ancillary Services</text>
+    <text x="42" y="274" class="f-mono" font-size="10.5" fill="#5d6d8c">Dynamic services · Reserve</text>
+
+    <!-- Grid Tariffs & Licences -->
+    <rect x="28" y="304" width="206" height="58" rx="8" fill="#ffffff" stroke="#d5dff0"/>
+    <text x="42" y="328" font-size="13.5" font-weight="600" fill="#111c36">Grid Tariffs &amp; Licences</text>
+    <text x="42" y="346" class="f-mono" font-size="10.5" fill="#5d6d8c">TNUoS · DUoS · BSUoS · NFD</text>
+  </g>
+
+  <!-- Dispute Tag on BM -> BMU Link -->
+  <g transform="translate(244, 152)">
+    <rect x="0" y="0" width="62" height="20" rx="10" fill="#d92d20"/>
+    <text x="31" y="13.5" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="600" fill="#ffffff">BLOCKED</text>
+  </g>
+
+  <!-- COLUMN 2: AGGREGATION LEVELS -->
+  <g class="f-sans">
+    <!-- Portfolio -->
+    <rect x="320" y="68" width="248" height="72" rx="9" fill="#ffffff" stroke="#c8d5ec"/>
+    <rect x="334" y="80" width="74" height="18" rx="4" fill="#e6edff"/>
+    <text x="371" y="92.5" text-anchor="middle" class="f-mono" font-size="10" font-weight="600" fill="#264ee6">PORTFOLIO</text>
+    <text x="418" y="93" font-size="13" font-weight="600" fill="#111c36">Trading / Company</text>
+    <text x="334" y="120" font-size="12" fill="#526280">Netted across sites &amp; desks</text>
+
+    <!-- BMU / Pool (BLOCKED) -->
+    <rect x="320" y="158" width="248" height="88" rx="9" fill="#fffafa" stroke="#d92d20" stroke-width="1.7"/>
+    <rect x="334" y="170" width="48" height="18" rx="4" fill="#fee4e2"/>
+    <text x="358" y="182.5" text-anchor="middle" class="f-mono" font-size="10" font-weight="600" fill="#b42318">BMU</text>
+    <text x="392" y="183" font-size="13" font-weight="700" fill="#111c36">TSO Settlement Unit</text>
+    <text x="334" y="208" font-size="12" fill="#7a271a">Disputed BM volume or cashout</text>
+    <text x="334" y="226" font-size="12" fill="#7a271a">with Elexon / NESO holds up all runs</text>
+
+    <!-- Asset -->
+    <rect x="320" y="280" width="248" height="82" rx="9" fill="#fffafa" stroke="#f0a8a2" stroke-width="1.5"/>
+    <rect x="334" y="292" width="54" height="18" rx="4" fill="#fee4e2"/>
+    <text x="361" y="304.5" text-anchor="middle" class="f-mono" font-size="10" font-weight="600" fill="#b42318">ASSET</text>
+    <text x="398" y="305" font-size="13" font-weight="600" fill="#111c36">BESS Meters &amp; Splits</text>
+    <text x="334" y="329" font-size="12" fill="#526280">Half-hourly metering, licences</text>
+    <text x="334" y="346" font-size="12" fill="#526280">&amp; client revenue-share contracts</text>
+  </g>
+
+  <!-- COLUMN 3: THREE BLOCKED SETTLEMENTS -->
+  <g class="f-sans">
+    <!-- 1. TSO Settlement -->
+    <rect x="632" y="68" width="220" height="82" rx="8" fill="#fff5f5" stroke="#d92d20" stroke-width="1.6"/>
+    <rect x="646" y="80" width="68" height="17" rx="4" fill="#d92d20"/>
+    <text x="680" y="92" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="600" fill="#ffffff">BLOCKED</text>
+    <text x="646" y="114" font-size="13.5" font-weight="700" fill="#912018">TSO Settlement</text>
+    <text x="646" y="133" font-size="12" fill="#7a271a">Elexon / NESO dispute open</text>
+
+    <!-- 2. Supplier Settlement -->
+    <rect x="632" y="170" width="220" height="84" rx="8" fill="#fff5f5" stroke="#d92d20" stroke-width="1.6"/>
+    <rect x="646" y="182" width="68" height="17" rx="4" fill="#d92d20"/>
+    <text x="680" y="194" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="600" fill="#ffffff">BLOCKED</text>
+    <text x="646" y="216" font-size="13.5" font-weight="700" fill="#912018">Supplier Settlement</text>
+    <text x="646" y="235" font-size="12" fill="#7a271a">Imbalance &amp; pass-throughs stalled</text>
+
+    <!-- 3. Asset Owner Settlement -->
+    <rect x="632" y="274" width="220" height="88" rx="8" fill="#fff5f5" stroke="#d92d20" stroke-width="1.6"/>
+    <rect x="646" y="286" width="68" height="17" rx="4" fill="#b42318"/>
+    <text x="680" y="298" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="600" fill="#ffffff">BLOCKED</text>
+    <text x="646" y="320" font-size="13.5" font-weight="700" fill="#912018">Asset Owner Payouts</text>
+    <text x="646" y="339" font-size="12" fill="#7a271a">Delayed or challenged invoices</text>
+  </g>
+
+  <!-- Bottom Callout Strip -->
+  <rect x="28" y="384" width="824" height="56" rx="8" fill="#0f1a33"/>
+  <circle cx="52" cy="412" r="6" fill="#f04438"/>
+  <text x="70" y="407" class="f-sans" font-size="12.5" font-weight="700" fill="#ffffff">One disputed BM settlement blocks the entire UK chain</text>
+  <text x="70" y="426" class="f-sans" font-size="12" fill="#c5d2eb">TSO, supplier, and asset-owner settlements stay stuck until the mismatch is traced and resolved.</text>
+</svg>
