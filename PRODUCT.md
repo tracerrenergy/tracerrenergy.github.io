@@ -8,7 +8,7 @@ web
 
 ## Mission
 
-Make settlement in flexible energy markets effortless, verifiable, and
+Make settlement in flexible energy markets verifiable and
 dispute-free—from daily `D+1` revenue estimates to monthly settlements,
 revisions, and annual true-ups.
 
