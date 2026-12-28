@@ -3,82 +3,412 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7fc">
-  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
-  <meta name="description" content="Radically transparent settlement for flexible energy markets. Model expected revenue in real time and trace every difference through official settlement runs.">
-  <title>Tracerr — Radically transparent settlement</title>
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="Make settlement in flexible energy markets effortless, verifiable, and dispute-free—from daily D+1 revenue estimates to monthly TSO reconciliations, client settlements, revisions, and periodical contract true-ups.">
+  <title>Tracerr — Effortless, verifiable settlement for flexible energy markets</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="proposals/style.css">
-  <link rel="stylesheet" href="site.css?v=12">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css?v=17">
 </head>
-<body class="standalone live-site">
-<main>
-<article class="concept two" id="top" aria-labelledby="page-title">
-  <header class="concept-top">
-    <a class="brand" href="#top" aria-label="Tracerr home">tracerr</a>
-    <a class="contact" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">Get in touch <span aria-hidden="true">↗</span></a>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Tracerr home">tracerr<span class="brand-dot" aria-hidden="true">.</span></a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#why-settlement-breaks">Why it breaks</a>
+        <a href="#market-engines">UK &amp; EU engines</a>
+        <a href="#workflow">Settlement workflow</a>
+        <a href="#ask-tracerr">Ask Tracerr AI</a>
+        <a href="#developers">Developers</a>
+      </nav>
+      <a class="btn btn-outline header-cta" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">
+        Get in touch
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
   </header>
 
-  <section class="hero-grid" aria-labelledby="page-title">
-    <div class="hero-copy">
-      <h1 id="page-title"><span>Radically transparent settlement</span> <em>for flexible energy markets.</em></h1>
-      <p class="lead">Model expected revenue across counterparties, challenge discrepancies in official settlement runs, and track resolutions through later reconciliations. Tracerr includes ready-to-use digital twins of Elexon’s and NESO’s settlement platforms, backed by governed time series and data lineage.</p>
-      <p class="hero-benefits">Monitor complex settlement streams and pinpoint where issues arise.</p>
-      <div class="hero-actions">
-        <a class="action" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">Talk about Tracerr <span aria-hidden="true">↗</span></a>
-        <a class="text-link" href="#platform">Explore the platform ↓</a>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Effortless, verifiable settlement <em>for flexible energy.</em></h1>
+          <p class="hero-lead">
+            Make multi-market settlement effortless, verifiable, and dispute-free—from daily <code>D+1</code> revenue estimates to monthly TSO invoice reconciliations, client payouts, revisions, and periodical contract true-ups.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">
+              Talk about Tracerr
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#market-engines">
+              Explore market twins
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5v9M4.5 9L8 12.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+
+          <div class="hero-pillars" aria-label="Core pillars of Tracerr">
+            <a class="pillar-link" href="#market-engines">
+              <span class="pillar-index">Part I</span>
+              <strong>UK and EU market calculation twins</strong>
+              <span>We implemented twins of NESO, Elexon, and EU TSOs flexibility settlement systems, for you to use.</span>
+            </a>
+            <a class="pillar-link" href="#workflow">
+              <span class="pillar-index">Part II</span>
+              <strong>Extendable settlement engine and optimised workflow</strong>
+              <span>Tracerr offers an extendable settlement engine and optimises the settlement workflow.</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Operational summary of Tracerr">
+          <div class="hero-card-head">
+            <strong>One connected chain</strong>
+            <span class="mono-badge">D+1 → M+1 → M+X</span>
+          </div>
+
+          <div class="chain-steps">
+            <div class="chain-step">
+              <span class="step-time">Daily</span>
+              <div>
+                <strong>D+1 Estimates</strong>
+                <p>Expected market and client revenues across portfolio, pool, and asset levels.</p>
+              </div>
+            </div>
+
+            <div class="chain-step">
+              <span class="step-time">Monthly</span>
+              <div>
+                <strong>Incoming &amp; Client Settlements</strong>
+                <p>Reconcile incoming <code>M+1</code> market statements against <code>D+1</code> estimates, then review and issue client settlements.</p>
+              </div>
+            </div>
+
+            <div class="chain-step">
+              <span class="step-time">Mixed</span>
+              <div>
+                <strong>Re-runs &amp; True-ups</strong>
+                <p>Compute <code>v2</code> revisions when updated runs or data arrive, compare versions, and run periodical contract true-ups.</p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- WHY FLEXIBLE ENERGY SETTLEMENT BREAKS (PAIN POINTS + BROKEN-LINK WEB SVG) -->
+    <section class="section section-white" id="why-settlement-breaks" aria-labelledby="breaks-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="breaks-title">Settlement shouldn’t drain engineering or risk client trust.</h2>
+          <p class="section-lead">
+            For single-market wind or gas plants, lower complexity made spreadsheets or simple settlement systems manageable. Spreadsheets can even give clients transparency—until complexity grows. Batteries operate across multiple, sometimes connected markets with mismatched aggregation levels—while new markets are added and rules evolve over time. One broken link stalls everything.
+          </p>
+        </div>
+
+        <div class="breaks-layout">
+          <figure class="diagram-frame">
+            <img
+              src="assets/flex-settlement-web.svg"
+              width="880"
+              height="460"
+              alt="UK flexible-energy settlement diagram showing Wholesale, Balancing Mechanism, NESO Ancillary Services, and Grid Tariffs flowing across portfolio, BMU, and asset levels. A disputed or blocked Balancing Mechanism settlement towards the TSO cascades and blocks TSO settlement, supplier settlement, and asset owner payouts."
+            >
+            <figcaption>
+              <strong>UK example — one blocked link stalls everyone:</strong> When a Balancing Mechanism settlement is disputed or blocked towards the TSO, supplier, TSO, and asset-owner settlements all stall behind it.
+            </figcaption>
+          </figure>
+
+          <div class="pain-list" aria-label="Key settlement pain points">
+            <article class="pain-item">
+              <h3>Heavy operational &amp; manual overhead</h3>
+              <p>Settlement is pure overhead—it should just work, and you want to spend as few resources on it as possible. Instead, teams spend days reconciling portfolio, pool, and asset data across spreadsheets and simple tools, and chasing TSOs over manual emails and portals.</p>
+            </article>
+
+            <article class="pain-item">
+              <h3>Blocked cash &amp; unexpected financial claims</h3>
+              <p>Unresolved mismatches delay high-value invoices. Worse, subtle oversights—misunderstood settlement rules, wrong trading assumptions, or a forgotten generation licence or NFD exemption—surface months later as painful financial claims.</p>
+            </article>
+
+            <article class="pain-item">
+              <h3>Reputational damage with asset owners</h3>
+              <p>Asset owners feel blind between monthly PDFs and distrust black-box adjustments. Every challenged payout or retroactive correction erodes commercial trust at renewal or when signing a new asset contract.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART I: OUT-OF-THE-BOX UK & EU MARKET CALCULATIONS -->
+    <section class="section section-tint" id="market-engines" aria-labelledby="impl-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="impl-title">Part I — Out-of-the-box market &amp; fee engines for the UK and Europe.</h2>
+          <p class="section-lead">
+            Don’t burn scarce quant and engineering time encoding fast-changing TSO rulebooks. Tracerr provides ready-to-use calculation twins for UK and European flexibility markets and fees—powering your <code>D+1</code> expected revenues and <code>M+1</code> invoice checks straight out of the box.
+          </p>
+        </div>
+
+        <div class="market-grid market-grid-4">
+          <article class="market-column">
+            <div class="market-meta">
+              <span class="mono-pill">UK · BSC</span>
+              <span class="run-sequence">II → SF → R1 → R3 → RF</span>
+            </div>
+            <h3>Elexon settlement</h3>
+            <p>
+              Calculate daily expected Balancing Mechanism and imbalance outcomes, then reconcile every official BSC settlement run as figures evolve from Initial Settlement through Final Reconciliation.
+            </p>
+          </article>
+
+          <article class="market-column">
+            <div class="market-meta">
+              <span class="mono-pill">UK · Balancing</span>
+              <span class="run-sequence">D+1 &amp; M+1 statements</span>
+            </div>
+            <h3>NESO services</h3>
+            <p>
+              Model dynamic containment/moderation/regulation and reserve revenues alongside availability and delivery performance deductions—ready to check against official NESO statements.
+            </p>
+          </article>
+
+          <article class="market-column">
+            <div class="market-meta">
+              <span class="mono-pill">EU · TSO &amp; Pools</span>
+              <span class="run-sequence">FCR · aFRR · Imbalance</span>
+            </div>
+            <h3>European TSO markets</h3>
+            <p>
+              Model pooled ancillary services and imbalance settlements across European TSOs (starting with Belgian Elia portfolio, FCR, aFRR, and activation-control penalty models, extensible across EU markets).
+            </p>
+          </article>
+
+          <article class="market-column">
+            <div class="market-meta">
+              <span class="mono-pill">UK &amp; EU · Net Margin</span>
+              <span class="run-sequence">Tariffs · Licences · Fees</span>
+            </div>
+            <h3>Grid costs, licences &amp; fees</h3>
+            <p>
+              Prevent nasty surprises from secondary charges. Model network tariffs, supplier pass-throughs, and licence-exemption exposure so trading assumptions match net reality.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PART II: EXTENDABLE SETTLEMENT FRAMEWORK & WORKFLOW -->
+    <section class="section section-white" id="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="workflow-title">Part II — Layer your client contract rules and optimise the workflow.</h2>
+          <p class="section-lead">
+            We maintain the public market rules; you own your client contract logic. Build bespoke pool-allocation, fee-split, and true-up rules directly on Tracerr’s extendable framework to cut operational overhead, prevent blocked cash, and build trust with asset owners.
+          </p>
+        </div>
+
+        <!-- 5 Stage Breakdown -->
+        <div class="stage-grid">
+          <article class="stage-item">
+            <span class="stage-tag">1 · Daily (D+1)</span>
+            <h3>Expected market &amp; client views</h3>
+            <p>See daily revenue estimates across portfolio, pool, and asset levels—so neither trading nor asset owners wait weeks to understand captured value.</p>
+          </article>
+
+          <article class="stage-item">
+            <span class="stage-tag">2 · Monthly (M+1)</span>
+            <h3>Reconcile incoming market invoices</h3>
+            <p>Match TSO and market statements to your <code>D+1</code> estimate. Auto-approve minor tolerances, trace gaps directly, dispute errors, or spread accepted deltas across assets.</p>
+          </article>
+
+          <article class="stage-item">
+            <span class="stage-tag">3 · Monthly (M+1)</span>
+            <h3>Review &amp; publish client settlements</h3>
+            <p>Upstream market updates flow straight into client candidates. Adjust, approve, and share managed views where clients see proof without exposing pool IP.</p>
+          </article>
+
+          <article class="stage-item">
+            <span class="stage-tag">4 · Same-Period Re-runs</span>
+            <h3>Versioned revisions &amp; pinned disputes</h3>
+            <p>When updated runs (<code>SF</code>, <code>R1</code>, <code>R3</code>) or corrected data arrive, Tracerr computes <code>v2</code> so you can compare <code>v1</code> vs. <code>v2</code> and verify linked disputes are resolved. <span class="muted-inline">Downstream ERP systems handle payment deltas and cash execution.</span></p>
+          </article>
+
+          <article class="stage-item stage-item-wide">
+            <span class="stage-tag">5 · Periodical Clauses</span>
+            <h3>Contract true-ups across accepted history</h3>
+            <p>Evaluate quarterly, annual, or custom contract terms—availability guarantees, cycle limits, revenue floors, tiered splits, and capacity tariffs—across your accepted monthly settlements, including any <code>v2</code> revisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASK TRACERR AI: 2 QUESTION SELECTORS + INLINE ANNOTATED VIEWER -->
+    <section class="section section-tint" id="ask-tracerr" aria-labelledby="ai-title">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ai-title">Ask Tracerr AI — self-serve answers without exposing IP.</h2>
+          <p class="section-lead">
+            Ask a plain-language question and get governed explanations, formulas, tables, and plots. Switch between the two example questions below and click any annotation to jump straight to that part of the response.
+          </p>
+        </div>
+
+        <div class="ai-switcher" role="tablist" aria-label="Example Ask Tracerr questions">
+          <button class="ai-tab is-active" type="button" role="tab" aria-selected="true" data-ai-tab="calc">
+            <strong>“How is the activation control penalty calculated and assigned to assets?”</strong>
+          </button>
+          <button class="ai-tab" type="button" role="tab" aria-selected="false" data-ai-tab="penalties">
+            <strong>“Why do BESS 9 and 10 have such high penalties?”</strong>
+          </button>
+        </div>
+
+        <div class="ai-inline-viewer" aria-label="Interactive annotated Ask Tracerr response">
+          <div class="ai-inline-body">
+            <div class="ai-inline-scroll" id="ai-inline-scroll">
+              <div class="ai-img-stage">
+                <img id="ai-inline-img" src="assets/ask-tracerr-calculation.png" alt="Ask Tracerr explaining how an activation control penalty is calculated and assigned to assets.">
+                <div class="annotation-highlights" id="ai-annotation-highlights" aria-hidden="true"></div>
+              </div>
+            </div>
+            <aside class="ai-inline-notes" aria-label="Response annotations">
+              <p class="notes-intro">Click an annotation to jump to and highlight that part of the response.</p>
+              <div class="notes-list" id="ai-notes-list"></div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="ai-pillars" aria-label="How Ask Tracerr serves internal teams and asset owners">
+          <article class="ai-pillar">
+            <h3>Managed transparency for clients</h3>
+            <p>Asset owners query their own asset or contracted pool metrics (<code>D+1</code> or settled) and link disputes to contested data—without seeing proprietary trading strategies.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Verifiable math &amp; pinned basis</h3>
+            <p>Every answer links back to the exact candidate ID, precedence (<code>m+1</code>), and arithmetic check so analysts and clients can trust the numbers immediately.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Bring your own agent</h3>
+            <p>Connect internal automation and dispute agents to prepare structured TSO portal tickets and evidence packs automatically.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEVELOPERS / INTEGRATE WITH THE TRACERR API -->
+    <section class="section section-navy" id="developers" aria-labelledby="dev-title">
+      <div class="container dev-grid">
+        <div class="dev-copy">
+          <h2 id="dev-title">Integrate with the Tracerr API from any language.</h2>
+          <p>
+            Build in the language and stack your team already uses—such as Python or C# .NET. Python is shown here as an example of how to trace custom functions, register domain concepts and time series, and create settlement candidates.
+          </p>
+          <ul class="dev-points">
+            <li>Works with any language via the Tracerr API, including Python and C# .NET</li>
+            <li>Annotate custom functions with <code>@autotrace</code> for automatic lineage</li>
+            <li>Register concepts, time series, and settlement candidates programmatically</li>
+          </ul>
+          <div class="dev-actions">
+            <a class="btn btn-light" href="mailto:hello@tracerr.com?subject=Tracerr%20API%20and%20documentation">
+              Request API walkthrough
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="docs-note">Full API reference and runnable tutorials will ship in dedicated Docs.</span>
+          </div>
+        </div>
+
+        <div class="code-window" aria-label="Illustrative Tracerr API example snippets in Python">
+          <div class="code-header">
+            <div class="code-tabs" role="tablist" aria-label="Code example tabs">
+              <button class="code-tab is-active" type="button" role="tab" aria-selected="true" data-code-tab="autotrace">autotrace.py</button>
+              <button class="code-tab" type="button" role="tab" aria-selected="false" data-code-tab="register">register.py</button>
+              <button class="code-tab" type="button" role="tab" aria-selected="false" data-code-tab="candidate">candidate.py</button>
+            </div>
+            <span class="code-badge">Illustrative preview</span>
+          </div>
+
+          <pre class="code-body is-active" data-code-panel="autotrace"><code><span class="tok-cm"># Annotate any calculation function with autotrace</span>
+<span class="tok-cm"># Inputs, outputs, and formula lineage are captured automatically</span>
+<span class="tok-kw">from</span> tracerr <span class="tok-kw">import</span> autotrace
+
+<span class="tok-fn">@autotrace</span>(concept=<span class="tok-str">"client_owner_payout"</span>)
+<span class="tok-kw">def</span> <span class="tok-fn">compute_owner_payout</span>(
+    allocated_penalty: float,
+    owner_share: float = <span class="tok-num">0.90</span>,
+) -&gt; float:
+    <span class="tok-kw">return</span> allocated_penalty * owner_share</code></pre>
+
+          <pre class="code-body" data-code-panel="register" hidden><code><span class="tok-cm"># Register a domain concept and link a time series to it</span>
+<span class="tok-kw">from</span> tracerr <span class="tok-kw">import</span> Client
+
+client = Client(area=<span class="tok-str">"UK"</span>)
+
+client.concepts.register(
+    id=<span class="tok-str">"client_owner_payout"</span>,
+    unit=<span class="tok-str">"EUR"</span>,
+    description=<span class="tok-str">"Net payout after fee split &amp; penalties"</span>,
+)
+
+client.time_series.register(
+    id=<span class="tok-str">"uk:bess-04:owner-payout"</span>,
+    concept=<span class="tok-str">"client_owner_payout"</span>,
+    resolution=<span class="tok-str">"30m"</span>,
+    asset=<span class="tok-str">"uk-bess-04"</span>,
+)</code></pre>
+
+          <pre class="code-body" data-code-panel="candidate" hidden><code><span class="tok-cm"># Create a monthly settlement candidate via the Tracerr API</span>
+<span class="tok-kw">from</span> tracerr <span class="tok-kw">import</span> Client
+
+client = Client(area=<span class="tok-str">"UK"</span>)
+
+candidate = client.settlements.create_candidate(
+    portfolio=<span class="tok-str">"uk-flex-pool-01"</span>,
+    period=<span class="tok-str">"2026-11"</span>,
+    precedence=<span class="tok-str">"m+1"</span>,
+)
+<span class="tok-fn">print</span>(candidate.id, candidate.status)</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CTA -->
+    <section class="section section-close" aria-labelledby="close-title">
+      <div class="container close-inner">
+        <div>
+          <h2 id="close-title">Make your UK &amp; EU settlement workflow effortless, verifiable, and dispute-free.</h2>
+          <p>Walk through your market reconciliation and client settlement process with us—from daily <code>D+1</code> estimates to multi-run revisions and periodical contract true-ups.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">
+          Talk about Tracerr
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">tracerr<span class="brand-dot" aria-hidden="true">.</span></a>
+        <span>© Tracerr · Settlement management for flexible energy markets</span>
+      </div>
+      <div class="footer-links">
+        <a href="#why-settlement-breaks">Why it breaks</a>
+        <a href="#market-engines">UK &amp; EU engines</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#ask-tracerr">Ask Tracerr</a>
+        <a href="mailto:hello@tracerr.com">hello@tracerr.com</a>
       </div>
     </div>
-    <div class="platform-visual">
-      <picture class="flow-schematic">
-        <source media="(max-width: 620px)" srcset="assets/settlement-flow-mobile.svg?v=7">
-        <img src="assets/settlement-flow.svg?v=7" alt="Elexon and NESO settlement, alongside grid costs and licence impact, connect to the Tracerr platform, which supports settlement for two clients and a supplier.">
-      </picture>
-    </div>
-  </section>
+  </footer>
 
-  <section class="feature-line" id="platform" aria-label="Platform capabilities">
-    <article><h2>Settlement lineage and auditability</h2><p>Trace each amount through calculations and revisions back to the time series and source data behind it.</p></article>
-    <article><h2>Validation and reconciliation</h2><p>Check for missing or inconsistent inputs, then compare each official settlement run with the expected result.</p></article>
-    <article><h2>Governed data exchange</h2><p>Keep the source, scope and version of shared settlement data clear across the parties involved.</p></article>
-    <article><h2>Customer questions and issue handling</h2><p>Connect a question to the amount and evidence it concerns, then check later runs for a resolution.</p></article>
-    <article><h2>AI-ready. Connect any agent.</h2><p>Give agents structured settlement data and lineage so their answers can point back to evidence.</p></article>
-  </section>
-
-  <section class="deep-dive" id="outcomes" aria-labelledby="outcomes-heading">
-    <div>
-      <h2 id="outcomes-heading">One revenue view, for all stakeholders.</h2>
-      <p>Market revenue estimates and actual settlements belong in the same auditable history. Tracerr helps every stakeholder see the difference, trace its cause and resolve questions without repeating the investigation.</p>
-    </div>
-    <div class="stakeholder-scene" aria-label="A shared Tracerr view for trading, finance, settlement and third parties">
-      <span class="stakeholder stakeholder-trading"><span class="stakeholder-icon" aria-hidden="true">T</span>Trading</span>
-      <span class="stakeholder stakeholder-finance"><span class="stakeholder-icon" aria-hidden="true">F</span>Finance</span>
-      <figure class="shot"><img src="proposals/assets/demo-pnl.jpg" alt="Tracerr market revenue analysis interface"><figcaption>MARKET REVENUE ESTIMATES / SETTLEMENT</figcaption></figure>
-      <span class="stakeholder stakeholder-settlement"><span class="stakeholder-icon" aria-hidden="true">S</span>Settlement</span>
-      <span class="stakeholder stakeholder-third"><span class="stakeholder-icon" aria-hidden="true">3</span>Third parties</span>
-    </div>
-  </section>
-
-  <section class="verticals" id="verticals" aria-labelledby="verticals-heading">
-    <div class="verticals-intro">
-      <h2 id="verticals-heading">Built for the UK flexibility market.</h2>
-      <p>Elexon runs, NESO service payments and grid charges move on different timelines. Tracerr connects the assumptions, calculations and corrections behind each one.</p>
-    </div>
-    <div class="verticals-grid">
-      <article><span>BSC SETTLEMENT</span><h3>Elexon settlement</h3><p>Model expected BM and imbalance outcomes, then reconcile each official run as figures change from initial settlement through final reconciliation. Trace every difference back to its inputs.</p></article>
-      <article><span>BALANCING SERVICES</span><h3>NESO settlement</h3><p>Bring service revenue, performance adjustments and payments into the same view. Compare expected amounts with NESO statements and explain later corrections.</p></article>
-      <article><span>NET REVENUE</span><h3>Grid costs &amp; licence impact</h3><p>See how TNUoS, DUoS and BSUoS affect net revenue, and model the cost exposure when generation licence exemption or non-final-demand status is missing.</p></article>
-    </div>
-  </section>
-
-  <section class="page-close" aria-labelledby="close-heading"><h2 id="close-heading">One platform for the whole settlement conversation across stakeholders.</h2><a class="action" href="mailto:hello@tracerr.com?subject=Tracerr%20platform">Let’s talk <span aria-hidden="true">↗</span></a></section>
-  <footer class="page-footer"><span>© Tracerr</span><a href="mailto:hello@tracerr.com">hello@tracerr.com</a></footer>
-</article>
-</main>
-<!-- Cloudflare Web Analytics -->
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3b860025bd504e4f84aeec783f666e25"}'></script>
-<!-- End Cloudflare Web Analytics -->
+  <script src="site.js?v=19"></script>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "3b860025bd504e4f84aeec783f666e25"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
